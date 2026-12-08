@@ -1,0 +1,19 @@
+# Rapporten och andra dokument med personuppgifter
+*.pdf
+*.docx
+
+# Data (StatsBomb-data ska inte läggas upp)
+*.rds
+*.RData
+*.Rhistory
+data/
+raw/
+
+# R-filer som genereras automatiskt
+.Rproj.user/
+.Rhistory
+.RData
+
+# OS-filer
+.DS_Store
+Thumbs.db
